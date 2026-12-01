@@ -34,5 +34,5 @@ Online Retail II (UCI Machine Learning Repository), UK online retailer transacti
 Python (pandas), Google Colab, Looker Studio.
 
 ## Files
-- retention_analysis.ipynb: the notebook
-- dashboard.pdf: dashboard export
+- customer_retention_analysis.ipynb: the notebook
+- Customer_Retention_and_Win-back_Analysis_(Online_Retail_II).pdf: dashboard export
