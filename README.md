@@ -1,4 +1,4 @@
-# online-retail-customer-retention
+ 
 # Customer Retention and Win-back Analysis (Online Retail II)
 
 Which customers drive sales, how fast do new customers stop buying, and which valuable customers are most at risk of going quiet?
